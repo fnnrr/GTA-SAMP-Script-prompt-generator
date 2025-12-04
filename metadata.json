@@ -1,0 +1,5 @@
+{
+  "name": "GTA-SAMP Script Prompt Generator",
+  "description": "A detailed prompt generator for creating GTA-SAMP scripts (.lua, .cleo, .asi) for PC (Moonloader) or Mobile (Monetloader). Helps define script purpose, features, triggers, and configurations for developers.",
+  "requestFramePermissions": []
+}
